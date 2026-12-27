@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- chore: migrate auto-rebase to LLazyEmail/pr-rebase [`#60`](https://github.com/LLazyEmail/fuck-ecoflow/pull/60)
 - docs: add static/llms.txt agent discovery stub [`#38`](https://github.com/LLazyEmail/fuck-ecoflow/pull/38)
 - chore: add static/robots.txt allowing crawl [`#40`](https://github.com/LLazyEmail/fuck-ecoflow/pull/40)
 - chore: recommend VS Code extensions for docs contributors [`#42`](https://github.com/LLazyEmail/fuck-ecoflow/pull/42)
@@ -575,6 +576,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Create star.md [`d9dc0d8`](https://github.com/LLazyEmail/fuck-ecoflow/commit/d9dc0d885c679827c1d7d9993dce608933b129a0)
 - Update cut-the-corners.md [`877af62`](https://github.com/LLazyEmail/fuck-ecoflow/commit/877af6245be957b0122753f052890498aa431b42)
 - Update ai-is-stupid.md [`5046fae`](https://github.com/LLazyEmail/fuck-ecoflow/commit/5046faeb98f64ac041ec2574035fb553ce045669)
+- chore: switch auto-rebase to LLazyEmail/pr-rebase [`bce654d`](https://github.com/LLazyEmail/fuck-ecoflow/commit/bce654dc75ba24ec070773be03936fac0d99e7a8)
 - chore(changelog): regenerate after merged pull request [`2d0bd20`](https://github.com/LLazyEmail/fuck-ecoflow/commit/2d0bd2011794daa8ca739b7148931990bffa9f70)
 - chore: add npm test/ci scripts wrapping checks + build [`e42fdb8`](https://github.com/LLazyEmail/fuck-ecoflow/commit/e42fdb8e5f9b3cf734a073537bcfdfdecf397784)
 - chore: bump @mdx-js/react to ^3.1.0 [`3ec0863`](https://github.com/LLazyEmail/fuck-ecoflow/commit/3ec08634640d8bc706e8e4c9cbc03bce73928ece)
@@ -623,6 +625,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/LLazyEmail/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/LLazyEmail/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/LLazyEmail/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`fe972bb`](https://github.com/LLazyEmail/fuck-ecoflow/commit/fe972bb17f717c985bd443c62f5db81d86313c1f)
 - chore(changelog): regenerate after merged pull request [`8d94aed`](https://github.com/LLazyEmail/fuck-ecoflow/commit/8d94aed8d5c6ff1c9ceba7530967bd21fab0c6ce)
 - chore(changelog): regenerate after merged pull request [`456508b`](https://github.com/LLazyEmail/fuck-ecoflow/commit/456508bf0cf5c84ec039301b06a7f37f4ffebab2)
 - chore(changelog): regenerate after merged pull request [`40114b9`](https://github.com/LLazyEmail/fuck-ecoflow/commit/40114b93f3e743be3c626431f21b664264be7417)
